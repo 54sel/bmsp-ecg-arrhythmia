@@ -35,7 +35,7 @@ COURSE = "Biomedical Signal Processing"
 TITLE = ("Interpretable Beat-Level Arrhythmia Detection on MIT-BIH: "
          "a Handcrafted-Feature Pipeline under the Inter-Patient Protocol")
 SHORT_TITLE = "Beat-level arrhythmia detection on MIT-BIH"
-STUDENT_NAME = "linshengfei"          # <-- fill in before submission
+STUDENT_NAME = "Lin Shengfei"          # <-- fill in before submission
 STUDENT_ID = "2315104025"            # <-- fill in before submission
 GITHUB = "https://github.com/54sel/bmsp-ecg-arrhythmia"
 SUBMIT_DATE = date(2026, 11, 28).strftime("%d %B %Y")

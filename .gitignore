@@ -25,3 +25,6 @@ docs/.eqcache/
 *.log
 *.tmp
 ~$*
+
+# QA renders
+qa_*.png
