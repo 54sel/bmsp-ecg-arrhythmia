@@ -22,7 +22,7 @@ from pdfkit import ACCENT, NAVY, RULE, Report, Rule  # noqa: E402
 OUT = ROOT / "BMSP_Code_Documentation.pdf"
 MET = ROOT / "results" / "metrics"
 
-GITHUB = "https://github.com/<username>/bmsp-ecg-arrhythmia"
+GITHUB = "https://github.com/54sel/bmsp-ecg-arrhythmia"
 TITLE = "BMSP ECG Arrhythmia Pipeline - Code Documentation"
 SHORT = "Code documentation - BMSP ECG arrhythmia pipeline"
 TODAY = date(2026, 11, 28).strftime("%d %B %Y")
@@ -47,8 +47,8 @@ r.story.append(Paragraph(
     f"extend the code is described here: environment, commands, module reference, cached "
     f"artefacts, configuration knobs and a mapping from each reported table or figure to the "
     f"script that produces it.<br/><br/>"
-    f"Repository: <font color='#2F6DB5'>{GITHUB}</font> &nbsp;&nbsp;|&nbsp;&nbsp; "
-    f"Python 3.10+ &nbsp;&nbsp;|&nbsp;&nbsp; Last updated: {TODAY}", S["cover_sub"]))
+    f"Repository: <font color='#2F6DB5'><link href=\"{GITHUB}\">{GITHUB}</link></font><br/>"
+    f"Python 3.10+ &nbsp;&nbsp;&middot;&nbsp;&nbsp; Last updated: {TODAY}", S["cover_sub"]))
 r.story.append(Spacer(1, 1.2 * cm))
 r.story.append(Rule(W, 0.6, RULE, 0, 8))
 sections = [

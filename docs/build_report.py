@@ -37,7 +37,7 @@ TITLE = ("Interpretable Beat-Level Arrhythmia Detection on MIT-BIH: "
 SHORT_TITLE = "Beat-level arrhythmia detection on MIT-BIH"
 STUDENT_NAME = "linshengfei"          # <-- fill in before submission
 STUDENT_ID = "2315104025"            # <-- fill in before submission
-GITHUB = "https://github.com/<username>/bmsp-ecg-arrhythmia"
+GITHUB = "https://github.com/54sel/bmsp-ecg-arrhythmia"
 SUBMIT_DATE = date(2026, 11, 28).strftime("%d %B %Y")
 
 
@@ -122,7 +122,7 @@ cover_rows = [
     ["Student name", STUDENT_NAME or "\u00b7 " * 24],
     ["Student ID", STUDENT_ID or "\u00b7 " * 16],
     ["Date", SUBMIT_DATE],
-    ["Code repository", f'<font color="#2F6DB5">{GITHUB.replace("<", "&lt;").replace(">", "&gt;")}</font>'],
+    ["Code repository", f'<font color="#2F6DB5"><link href="{GITHUB}">{GITHUB}</link></font>'],
 ]
 ct = Table([[Paragraph(f"<b>{a}</b>", S["table_left"]), Paragraph(b, S["table_left"])]
             for a, b in cover_rows],
@@ -955,9 +955,11 @@ for i, t in enumerate(refs, 1):
 
 # ---------------------------------------------------------------- appendix
 r.h1("Appendix A - Repository and reproduction")
-r.p("The complete implementation is released at "
-    f"<font color='#2F6DB5'>{GITHUB}</font>. The three commands below regenerate every "
-    "figure and every number in this report from scratch:")
+r.p("The complete implementation is released as a public repository. Every figure and every "
+    "number in this report can be regenerated from it with the three commands below.")
+r.story.append(Paragraph(
+    f'<font color="#2F6DB5"><link href="{GITHUB}">{GITHUB}</link></font>',
+    ParagraphStyle("repo_link", parent=S["body"], alignment=0, spaceAfter=8)))
 r.code("""python -m venv .venv && source .venv/bin/activate   # Windows: .venv\\Scripts\\activate
 pip install -r requirements.txt
 
