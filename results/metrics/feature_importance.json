@@ -1,0 +1,122 @@
+[
+  {
+    "feature": "rr:rr_prev",
+    "importance": 0.08383062197983211
+  },
+  {
+    "feature": "rr:rr_ratio_prev",
+    "importance": 0.053670697529572355
+  },
+  {
+    "feature": "morph:kurt",
+    "importance": 0.05198862381441715
+  },
+  {
+    "feature": "rr:rr_diff",
+    "importance": 0.047983922395011744
+  },
+  {
+    "feature": "rr:rr_local_med",
+    "importance": 0.04641777044054585
+  },
+  {
+    "feature": "rr:rr_next",
+    "importance": 0.03532981647766159
+  },
+  {
+    "feature": "rr:rr_ratio_next",
+    "importance": 0.03397522961558907
+  },
+  {
+    "feature": "morph:max",
+    "importance": 0.032086753114210505
+  },
+  {
+    "feature": "morph:r_amp",
+    "importance": 0.03139020287657057
+  },
+  {
+    "feature": "raw_10",
+    "importance": 0.031083812032776797
+  },
+  {
+    "feature": "morph:qrs_width",
+    "importance": 0.02956259666631366
+  },
+  {
+    "feature": "morph:mean_abs",
+    "importance": 0.028944840295380195
+  },
+  {
+    "feature": "spec:p_1_5",
+    "importance": 0.022064382437287648
+  },
+  {
+    "feature": "raw_9",
+    "importance": 0.019068555956743387
+  },
+  {
+    "feature": "spec:rel_1_5",
+    "importance": 0.017085741435048304
+  },
+  {
+    "feature": "morph:skew",
+    "importance": 0.016959732296551473
+  },
+  {
+    "feature": "morph:qrs_ratio",
+    "importance": 0.016746698565891727
+  },
+  {
+    "feature": "spec:p_5_15",
+    "importance": 0.01473281927898232
+  },
+  {
+    "feature": "wav:wav_sqrtrel_4",
+    "importance": 0.014697297405524218
+  },
+  {
+    "feature": "wav:wav_rel_3",
+    "importance": 0.014156185904337218
+  },
+  {
+    "feature": "wav:wav_rel_0",
+    "importance": 0.013653825244750907
+  },
+  {
+    "feature": "morph:energy",
+    "importance": 0.01283203984468142
+  },
+  {
+    "feature": "rr:rr_prev2",
+    "importance": 0.012401009522317055
+  },
+  {
+    "feature": "spec:entropy",
+    "importance": 0.012378495747582258
+  },
+  {
+    "feature": "wav:wav_sqrtrel_0",
+    "importance": 0.012228328482928904
+  },
+  {
+    "feature": "wav:wav_sqrtrel_3",
+    "importance": 0.012217562816128485
+  },
+  {
+    "feature": "morph:rms",
+    "importance": 0.011723573828745112
+  },
+  {
+    "feature": "spec:centroid",
+    "importance": 0.011718888816133968
+  },
+  {
+    "feature": "wav:wav_sqrtrel_2",
+    "importance": 0.011203645002537954
+  },
+  {
+    "feature": "morph:q_amp",
+    "importance": 0.011118989403647138
+  }
+]
